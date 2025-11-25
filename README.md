@@ -1,0 +1,2 @@
+# Notkir
+A hardcore SMP
